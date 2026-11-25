@@ -15,6 +15,7 @@ const nextConfig: NextConfig = {
         hostname: "images.pexels.com",
       },
     ],
+    unoptimized: true,
   },
   turbopack: {
     rules: {

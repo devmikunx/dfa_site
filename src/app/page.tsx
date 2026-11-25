@@ -6,21 +6,21 @@ import { Button } from "@/components/ui/button";
 import { Eyebrow } from "@/components/ui/eyebrow";
 import { IMAGES, HERO_CONTENT, SITE_META } from "@/constants";
 import { IMPACT_ITEMS, ORG_STRUCTURES, INTRO_PARAGRAPHS } from "@/data/home";
+import { preload } from "react-dom";
 
 /* -------------------------------------------------------------------------- */
 /*                              SECTION FUNCTIONS                             */
 /* -------------------------------------------------------------------------- */
 
 function HeroSection() {
+  preload(IMAGES.hero, { as: "image" });
   return (
     <section className="relative min-h-[100svh] lg:min-h-screen flex items-center overflow-hidden">
-      <Image
-        src={IMAGES.hero}
-        alt="Community members gathered together"
-        fill
-        className="object-cover"
-        priority
-        sizes="100vw"
+      <div
+        className="absolute inset-0 bg-cover bg-center"
+        style={{ backgroundImage: `url("${IMAGES.hero}")` }}
+        role="img"
+        aria-label="Community members gathered together"
       />
 
       {/* Desktop: dark behind text on the left, open/clear on the right */}
