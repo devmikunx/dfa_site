@@ -27,6 +27,7 @@ const errorClass = "font-body text-xs text-[#F06442] mt-1";
 
 export function ContactForm() {
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
 
   const {
     register,
@@ -36,9 +37,29 @@ export function ContactForm() {
     resolver: zodResolver(contactSchema),
   });
 
-  const onSubmit = async (_data: ContactFormValues) => {
-    await new Promise((resolve) => setTimeout(resolve, 800));
-    setIsSubmitted(true);
+  const onSubmit = async (data: ContactFormValues) => {
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+
+      if (!response.ok) {
+        const result = await response.json();
+        throw new Error(result.error || "Submission failed.");
+      }
+
+      setIsSubmitted(true);
+    } catch (err) {
+      console.error("Form submission error:", err);
+      // Surface a user-visible error — add a state variable for this
+      setSubmitError(
+        err instanceof Error
+          ? err.message
+          : "Something went wrong. Please try again or email us directly."
+      );
+    }
   };
 
   if (isSubmitted) {
@@ -52,9 +73,6 @@ export function ContactForm() {
         </h3>
         <p className="font-body text-sm text-[#174D3A]/70 max-w-sm leading-relaxed">
           Thank you for reaching out to De Future Audacious. Your message has been received and we will be in touch.
-        </p>
-        <p className="font-body text-xs text-[#174D3A]/40 mt-4 max-w-xs leading-relaxed">
-          Note: form submission integration is pending. For immediate correspondence, please use the email address above.
         </p>
       </div>
     );
@@ -169,6 +187,11 @@ export function ContactForm() {
       </div>
 
       <div>
+        {submitError && (
+          <p className="font-body text-sm text-[#F06442] leading-relaxed" role="alert">
+            {submitError}
+          </p>
+        )}
         <Button
           type="submit"
           variant="primary"

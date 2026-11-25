@@ -48,16 +48,8 @@ export interface ReachPillar {
   subtitle: string;
   description: string;
   focusAreas: string[];
-  image: string;
-  imageAlt: string;
-}
-
-export interface ReachPillar2 {
-  number: string;
-  title: string;
-  subtitle: string;
-  description: string;
-  focusAreas: string[];
+  image?: string;
+  imageAlt?: string;
 }
 
 export interface ContactFormData {

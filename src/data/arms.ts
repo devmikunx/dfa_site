@@ -1,4 +1,4 @@
-import type { OrgStructure,  GicPillar, ReachPillar2 } from "@/types";
+import type { OrgStructure,  GicPillar, ReachPillar } from "@/types";
 
 export const ORG_STRUCTURES: OrgStructure[] = [
   {
@@ -26,7 +26,7 @@ export const ORG_STRUCTURES: OrgStructure[] = [
         number: "02",
         name: "Patrons and Matrons",
         description:
-          "Patrons and Matrons are leaders and community members drawn from different walks of life. They serve as guiding figures — the shoulders on which the managers and members of DFA stand — providing support, wisdom and guidance towards clarity, purposeful activities and impactful outcomes.",
+          "Patrons and Matrons are leaders and community members drawn from different walks of life. They serve as guiding figures - the shoulders on which the managers and members of DFA stand - providing support, wisdom and guidance towards clarity, purposeful activities and impactful outcomes.",
         focusAreas: [
           "Leadership guidance",
           "Community representation",
@@ -54,7 +54,7 @@ export const ORG_STRUCTURES: OrgStructure[] = [
     classification: "B",
     label: "Intermediary Structure",
     description:
-      "The Intermediary Structure bridges internal leadership with community-facing work. These three arms focus on education, research and enterprise — translating DFA's values into knowledge, scholarship and opportunity.",
+      "The Intermediary Structure bridges internal leadership with community-facing work. These three arms focus on education, research and enterprise - translating DFA's values into knowledge, scholarship and opportunity.",
     arms: [
       {
         id: "de-educationists",
@@ -102,7 +102,7 @@ export const ORG_STRUCTURES: OrgStructure[] = [
     classification: "C",
     label: "Impact / Community-Based Structure",
     description:
-      "The Impact / Community-Based Structure is DFA's public-facing arm — where its purpose meets people. REACH, GIC and RCG each address distinct dimensions of community development, personal growth and broader human flourishing.",
+      "The Impact / Community-Based Structure is DFA's public-facing arm - where its purpose meets people. REACH, GIC and RCG each address distinct dimensions of community development, personal growth and broader human flourishing.",
     arms: [
       {
         id: "reach",
@@ -129,7 +129,7 @@ export const ORG_STRUCTURES: OrgStructure[] = [
         tagline: "ELEVATE",
         fullName: "Growth Impact Conference",
         description:
-          "GIC is the self-discovery institute of De Future Audacious, establishing a holistic lifestyle for anyone who engages with its activities. Through its ELEVATE identity — Higher Minds, Bolder Leaders, Brighter Communities — GIC focuses on capacity building, mindset transformation and leadership development as pathways to purposeful living and sustainable impact.",
+          "GIC is the self-discovery institute of De Future Audacious, establishing a holistic lifestyle for anyone who engages with its activities. Through its ELEVATE identity - Higher Minds, Bolder Leaders, Brighter Communities - GIC focuses on capacity building, mindset transformation and leadership development as pathways to purposeful living and sustainable impact.",
         focusAreas: [
           "Capacity building",
           "Mindset transformation",
@@ -146,7 +146,7 @@ export const ORG_STRUCTURES: OrgStructure[] = [
         tagline: "PROCLAIMERS",
         fullName: "Revelation Cornerstone Globe",
         description:
-          "RCG — Revelation Cornerstone Globe — is the Great Commission arm of De Future Audacious. Through its PROCLAIMERS identity, RCG carries forward a commitment to purpose, outreach and the broader calling that shapes DFA's engagement with communities and the world.",
+          "RCG - Revelation Cornerstone Globe - is the Great Commission arm of De Future Audacious. Through its PROCLAIMERS identity, RCG carries forward a commitment to purpose, outreach and the broader calling that shapes DFA's engagement with communities and the world.",
         focusAreas: [
           "Great Commission",
           "Community outreach",
@@ -157,7 +157,7 @@ export const ORG_STRUCTURES: OrgStructure[] = [
   },
 ];
 
-export const REACH_PILLARS: ReachPillar2[] = [
+export const REACH_PILLARS: ReachPillar[] = [
   {
     number: "01",
     title: "Community Health Outreach & Engagement",

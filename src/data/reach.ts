@@ -1,72 +1,74 @@
-import type { ReachPillar } from "@/types";
-import { UNSPLASH_IMAGES } from "@/constants";
+export interface NavItem {
+  label: string;
+  href: string;
+}
 
-export const REACH_PILLARS: ReachPillar[] = [
+export type Event = {
+  id: string;
+  title: string;
+  theme: string;
+  themeStatement: string;
+  description: string;
+  focusPoints: string[];
+  date: string;
+  venue: string;
+  status: "upcoming" | "past" | "tba";
+  image: string;
+  imageAlt: string;
+};
+
+export interface OrgArm {
+  id: string;
+  number: string;
+  name: string;
+  acronym?: string;
+  tagline?: string;
+  fullName?: string;
+  description: string;
+  focusAreas?: string[];
+}
+
+export interface OrgStructure {
+  id: string;
+  classification: string;
+  label: string;
+  description: string;
+  arms: OrgArm[];
+}
+
+export interface GicPillar {
+  number: string;
+  title: string;
+  focusAreas: string[];
+}
+
+export interface ReachPillar {
+  number: string;
+  title: string;
+  subtitle: string;
+  description: string;
+  focusAreas: string[];
+  image?: string;
+  imageAlt?: string;
+}
+
+export const intermediaryMedia = [
   {
-    number: "01",
-    title: "Community Health Outreach & Engagement",
-    subtitle: "Promoting Healthier Lives.",
-    description:
-      "REACH promotes health awareness and preventive education through community-focused engagement. Its health outreach focus centres on helping individuals and communities understand health issues, encourage healthier practices and access appropriate screening and referral opportunities.",
-    focusAreas: [
-      "Health Education",
-      "Disease Prevention",
-      "Screenings & Referrals",
-      "Wellness Campaigns",
-      "Community Engagement",
-    ],
-    image: UNSPLASH_IMAGES.healthOutreach,
-    imageAlt: "Community health outreach workers in the field",
+    src: "/placeholder.jpg",
+    alt: "Educators in a learning environment",
   },
   {
-    number: "02",
-    title: "Community Welfarism & Support",
-    subtitle: "Supporting Individuals. Strengthening Families.",
-    description:
-      "REACH recognises the importance of community support and collective wellbeing. Through its welfare focus, it seeks to support individuals and families, encourage community care and promote access to resources that contribute to an improved quality of life.",
-    focusAreas: [
-      "Social Support",
-      "Vulnerable Group Assistance",
-      "Nutrition & Food Support",
-      "Sanitation & Hygiene Advocacy",
-      "Community Welfare Initiatives",
-    ],
-    image: UNSPLASH_IMAGES.communityWelfare,
-    imageAlt: "Community welfare and support activities",
+    src: "/placeholder.jpg",
+    alt: "Research and scholarly work",
   },
   {
-    number: "03",
-    title: "Skills Development & Sustainable Community Impact",
-    subtitle: "Empowering People for Sustainable Growth.",
-    description:
-      "REACH promotes skills development and empowerment as important parts of sustainable community development. Through vocational and digital skills, mentorship, coaching and entrepreneurship support, the initiative focuses on equipping individuals with opportunities to improve their capabilities.",
-    focusAreas: [
-      "Vocational & Digital Skills",
-      "Mentorship & Coaching",
-      "Entrepreneurship Support",
-      "Youth & Women Empowerment",
-      "Sustainable Community Initiatives",
-    ],
-    image: UNSPLASH_IMAGES.skillsDev,
-    imageAlt: "Skills training and development session",
+    src: "/placeholder.jpg",
+    alt: "Enterprise and community connection",
   },
 ];
 
-export const REACH_IMPACT_ITEMS = [
-  {
-    title: "Healthier People",
-    description: "Promoting health awareness, education and improved community wellbeing.",
-  },
-  {
-    title: "Stronger Communities",
-    description: "Encouraging support, engagement and collective responsibility.",
-  },
-  {
-    title: "More Opportunities",
-    description: "Equipping individuals with skills, knowledge and opportunities for growth.",
-  },
-  {
-    title: "Lasting Impact",
-    description: "Supporting sustainable initiatives that contribute to long-term community development.",
-  },
+export const collectivePurposePhrases = [
+  "Healthier People.",
+  "Stronger Communities.",
+  "Brighter Futures.",
 ];

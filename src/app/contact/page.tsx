@@ -5,7 +5,7 @@ import { Mail, Phone, MapPin, ArrowRight } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { Eyebrow } from "@/components/ui/eyebrow";
 import { ContactForm } from "@/components/sections/contact-form";
-import { CONTACT_INFO, SOCIAL_LINKS, UNSPLASH_IMAGES } from "@/constants";
+import { CONTACT_INFO, SOCIAL_LINKS, IMAGES } from "@/constants";
 
 export const metadata: Metadata = {
   title: "Contact Us | De Future Audacious",
@@ -59,7 +59,7 @@ export default function ContactPage() {
             <div className="lg:col-span-5 hidden lg:block">
               <div className="relative aspect-[16/10] rounded-xl overflow-hidden border border-[#174D3A]/10">
                 <Image
-                  src={UNSPLASH_IMAGES.getInvolved}
+                  src={IMAGES.getInvolved}
                   alt="People connecting and collaborating"
                   fill
                   className="object-cover"

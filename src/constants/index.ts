@@ -27,22 +27,28 @@ export const CONTACT_INFO = {
   address: "15, Kofesu, FUNAAB Gate, Camp, Abeokuta, Ogun State ",
 };
 
-export const UNSPLASH_IMAGES = {
-  hero: "https://images.unsplash.com/photo-1529070538774-1843cb3265df?w=1600&q=80&auto=format&fit=crop",
-  intro: "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=900&q=80&auto=format&fit=crop",
-  capacityBuilding: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=900&q=80&auto=format&fit=crop",
-  mindset: "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=900&q=80&auto=format&fit=crop",
-  leadership: "https://images.unsplash.com/photo-1543269865-cbf427effbad?w=900&q=80&auto=format&fit=crop",
-  reach: "https://images.unsplash.com/photo-1593113616828-6f22bca04804?w=900&q=80&auto=format&fit=crop",
-  healthOutreach: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=900&q=80&auto=format&fit=crop",
-  communityWelfare: "https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?w=900&q=80&auto=format&fit=crop",
-  skillsDev: "https://images.unsplash.com/photo-1573164574511-73c773193279?w=900&q=80&auto=format&fit=crop",
-  aboutHero: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1400&q=80&auto=format&fit=crop",
-  conference: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&q=80&auto=format&fit=crop",
-  community: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=1200&q=80&auto=format&fit=crop",
-  getInvolved: "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=1200&q=80&auto=format&fit=crop",
-  ourStory: "https://images.unsplash.com/photo-1491438590914-bc09fcaaf77a?w=900&q=80&auto=format&fit=crop",
-  educators: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=900&q=80&auto=format&fit=crop",
-  research: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900&q=80&auto=format&fit=crop",
-  enterprise: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900&q=80&auto=format&fit=crop",
+export const IMAGES = {
+  hero: "/hero.jpg",
+  intro:
+    "/build.jpg",
+  getInvolved:
+    "/getInvolved.jpg",
+
+};
+
+export const HERO_CONTENT = {
+  eyebrow: "People | Purpose | Impact",
+  headingMain: "Empowering People.",
+  headingAccent: "Strengthening Communities.",
+  body:
+    "De Future Audacious is an NGO committed to developing people, creating opportunities and strengthening communities through nine organisational arms and three major structures.",
+  primaryButton: "Explore Our Work",
+  secondaryButton: "Get Involved",
+};
+
+export const SITE_META = {
+  title: "De Future Audacious",
+  description:
+    "An NGO committed to developing people, creating opportunities and strengthening communities through nine organisational arms and three major structures.",
+  tagline: "People. Purpose. Impact.",
 };

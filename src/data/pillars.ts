@@ -1,4 +1,4 @@
-import { UNSPLASH_IMAGES } from "@/constants";
+import { IMAGES } from "@/constants";
 
 export const GIC_DEVELOPMENT_PILLARS = [
   {
@@ -14,7 +14,7 @@ export const GIC_DEVELOPMENT_PILLARS = [
       "Innovation",
       "Career Advancement",
     ],
-    image: UNSPLASH_IMAGES.capacityBuilding,
+    image: "/placeholder.jpg",
     imageAlt: "Group of young professionals in a learning workshop",
   },
   {
@@ -30,7 +30,7 @@ export const GIC_DEVELOPMENT_PILLARS = [
       "Mentorship",
       "Character Development",
     ],
-    image: UNSPLASH_IMAGES.mindset,
+    image: "/placeholder.jpg",
     imageAlt: "Mentor and mentee in conversation",
   },
   {
@@ -46,7 +46,7 @@ export const GIC_DEVELOPMENT_PILLARS = [
       "Community Impact",
       "Social Responsibility",
     ],
-    image: UNSPLASH_IMAGES.leadership,
+    image: "/placeholder.jpg",
     imageAlt: "Leadership training session with participants",
   },
 ];

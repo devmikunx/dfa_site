@@ -57,7 +57,7 @@ export function Header() {
               href="/"
               onClick={() => setOpenMenuPathname(null)}
               className="relative block h-10 w-[130px] max-h-10 max-w-[130px] md:h-12 md:w-[160px] md:max-h-12 md:max-w-[160px] flex-shrink-0 transition-opacity duration-300 hover:opacity-90"
-              aria-label="De Future Audacious — Home"
+              aria-label="De Future Audacious - Home"
             >
               <Image
                 src="/De Future Audacious.svg"

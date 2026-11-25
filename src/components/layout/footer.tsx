@@ -19,7 +19,7 @@ export function Footer() {
               <Link
                 href="/"
                 className="relative block h-12 w-[160px] max-h-12 max-w-[160px] md:h-14 md:w-[190px] md:max-h-14 md:max-w-[190px] mb-4 transition-opacity duration-300 hover:opacity-90"
-                aria-label="De Future Audacious — Home"
+                aria-label="De Future Audacious - Home"
               >
                 <Image
                   src="/De Future Audacious.svg"
