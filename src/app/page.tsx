@@ -6,30 +6,23 @@ import { Button } from "@/components/ui/button";
 import { Eyebrow } from "@/components/ui/eyebrow";
 import { IMAGES, HERO_CONTENT, SITE_META } from "@/constants";
 import { IMPACT_ITEMS, ORG_STRUCTURES, INTRO_PARAGRAPHS } from "@/data/home";
-import { preload } from "react-dom";
-
-/* -------------------------------------------------------------------------- */
-/*                              SECTION FUNCTIONS                             */
-/* -------------------------------------------------------------------------- */
 
 function HeroSection() {
-  preload(IMAGES.hero, { as: "image" });
   return (
-    <section className="relative min-h-[100svh] lg:min-h-screen flex items-center overflow-hidden">
-      <div
-        className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: `url("${IMAGES.hero}")` }}
-        role="img"
-        aria-label="Community members gathered together"
+    <section className="relative min-h-[100svh] lg:min-h-screen flex items-center overflow-hidden bg-[#0E3326]">
+      <Image
+        src={IMAGES.hero}
+        alt="Community members gathered together"
+        fill
+        priority
+        fetchPriority="high"
+        quality={80}
+        className="object-cover object-center"
+        sizes="100vw"
       />
 
-      {/* Desktop: dark behind text on the left, open/clear on the right */}
       <div className="hidden md:block absolute inset-0 bg-gradient-to-r from-[#0E3326]/90 via-[#174D3A]/65 to-[#174D3A]/15" />
-
-      {/* Mobile: balanced vertical gradient since text spans full width */}
       <div className="md:hidden absolute inset-0 bg-gradient-to-t from-[#0E3326]/90 via-[#0E3326]/65 to-[#0E3326]/40" />
-
-      {/* Subtle top shadow so the navbar links remain legible */}
       <div className="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-[#0E3326]/60 to-transparent pointer-events-none" />
 
       <Container className="relative z-10 pt-28 pb-16 md:pt-32 md:pb-20">
@@ -378,10 +371,6 @@ function ClosingBarSection() {
     </section>
   );
 }
-
-/* -------------------------------------------------------------------------- */
-/*                                  MAIN PAGE                                 */
-/* -------------------------------------------------------------------------- */
 
 export default function HomePage() {
   return (
