@@ -5,7 +5,7 @@ import "./globals.css";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 
-const siteUrl = "https://thefutureaudacious.org";
+const siteUrl = "https://defutureaudacious.org";
 const siteName = "De Future Audacious";
 const siteDescription =
   "De Future Audacious is committed to empowering individuals, developing people and strengthening communities through capacity building, mindset transformation and leadership development.";
