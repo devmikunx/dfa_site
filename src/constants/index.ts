@@ -41,7 +41,7 @@ export const HERO_CONTENT = {
   headingMain: "Empowering People.",
   headingAccent: "Strengthening Communities.",
   body:
-    "De Future Audacious is an NGO committed to developing people, creating opportunities and strengthening communities through nine organisational arms and three major structures.",
+    "De Future Audacious (DFA) is an NGO committed to developing people, creating opportunities and strengthening communities through nine organisational arms and three major structures.",
   primaryButton: "Explore Our Work",
   secondaryButton: "Get Involved",
 };

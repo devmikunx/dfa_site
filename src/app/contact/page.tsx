@@ -10,7 +10,7 @@ import { CONTACT_INFO, SOCIAL_LINKS, IMAGES } from "@/constants";
 export const metadata: Metadata = {
   title: "Contact Us | De Future Audacious",
   description:
-    "Get in touch with De Future Audacious. We would love to connect.",
+    "Get in touch with De Future Audacious (DFA) in Abeokuta, Ogun State. Contact us about partnerships, volunteering or our initiatives.",
 };
 
 const contactDetails = [

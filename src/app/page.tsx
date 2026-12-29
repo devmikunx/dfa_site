@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
@@ -6,6 +7,14 @@ import { Button } from "@/components/ui/button";
 import { Eyebrow } from "@/components/ui/eyebrow";
 import { IMAGES, HERO_CONTENT, SITE_META } from "@/constants";
 import { IMPACT_ITEMS, ORG_STRUCTURES, INTRO_PARAGRAPHS } from "@/data/home";
+
+export const metadata: Metadata = {
+  title: {
+    absolute: "De Future Audacious (DFA) | People. Purpose. Impact.",
+  },
+  description:
+    "De Future Audacious (DFA) is an NGO committed to developing people, creating opportunities and strengthening communities through nine organisational arms and three major structures.",
+};
 
 function HeroSection() {
   return (
@@ -65,7 +74,7 @@ function OrganisationIntroSection() {
       <Container>
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
           <div className="lg:col-span-6">
-            <Eyebrow className="mb-3">About De Future Audacious</Eyebrow>
+            <Eyebrow className="mb-3">About De Future Audacious (DFA)</Eyebrow>
             <h2 className="section-heading text-[#174D3A] mb-6">
               From Collective to NGO.
             </h2>

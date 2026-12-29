@@ -1,9 +1,9 @@
-
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
+import { CONTACT_INFO } from "@/constants";
 
 const siteUrl = "https://defutureaudacious.org";
 const siteName = "De Future Audacious";
@@ -34,6 +34,12 @@ export const metadata: Metadata = {
 
   keywords: [
     "De Future Audacious",
+    "DFA",
+    "Defuture Audacious",
+    "Defuture",
+    "Audacious",
+    "DFA Abeokuta",
+    "De Future Audacious Abeokuta",
     "People Purpose Impact",
     "community development",
     "leadership development",
@@ -104,6 +110,26 @@ export const viewport: Viewport = {
   colorScheme: "light",
 };
 
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@type": "NGO",
+  name: "De Future Audacious",
+  alternateName: ["DFA", "Defuture Audacious"],
+  url: siteUrl,
+  logo: `${siteUrl}/De%20Future%20Audacious.png`,
+  image: `${siteUrl}/De%20Future%20Audacious.png`,
+  description: siteDescription,
+  email: CONTACT_INFO.email,
+  telephone: `+234${CONTACT_INFO.phone.replace(/^0/, "")}`,
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: CONTACT_INFO.address.trim(),
+    addressLocality: "Abeokuta",
+    addressRegion: "Ogun State",
+    addressCountry: "NG",
+  },
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -112,6 +138,12 @@ export default function RootLayout({
   return (
     <html lang="en-NG">
       <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(organizationSchema).replace(/</g, "\\u003c"),
+          }}
+        />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"

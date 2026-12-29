@@ -10,7 +10,7 @@ import { collectivePurposePhrases } from "@/data/our-work";
 export const metadata: Metadata = {
   title: "Our Work | De Future Audacious",
   description:
-    "Explore DFA's nine organisational arms across its Internal, Intermediary and Impact structures.",
+    "Explore the nine organisational arms of De Future Audacious (DFA) across its Internal, Intermediary and Impact structures.",
 };
 
 const internalStructure = ORG_STRUCTURES.find((s) => s.id === "internal")!;

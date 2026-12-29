@@ -11,7 +11,7 @@ import { structureSummaries, identityPillars, identityClosingPhrases } from "@/d
 export const metadata: Metadata = {
   title: "About Us | De Future Audacious",
   description:
-    "Learn how De Future Audacious evolved from a collective business enterprise into an NGO committed to people development, community empowerment and lasting impact.",
+    "Learn how De Future Audacious (DFA) evolved from a collective business enterprise into an NGO committed to people development, community empowerment and lasting impact.",
 };
 
 function AboutHeroSection() {
@@ -21,7 +21,7 @@ function AboutHeroSection() {
 
       <Container className="relative z-10">
         <Eyebrow light className="mb-3 sm:mb-4">
-          About De Future Audacious
+          About De Future Audacious (DFA)
         </Eyebrow>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 lg:gap-10 items-end">
@@ -36,7 +36,7 @@ function AboutHeroSection() {
 
           <div className="lg:col-span-4">
             <p className="font-body text-sm md:text-base text-[#F0F0E4]/80 leading-relaxed">
-              De Future Audacious is an organisation committed to developing
+              De Future Audacious (DFA) is an organisation committed to developing
               people, creating opportunities and contributing to stronger, more
               vibrant communities.
             </p>
